@@ -51,7 +51,7 @@ These are proposed system roles; no municipal integration or public deployment i
 
 ## 5. Entity–Relationship Diagram (ERD)
 
-![Entity Relationship Diagram](diagrams/01_ER_Diagram.png)
+![Entity Relationship Diagram](01_ER_Diagram.png)
 
 ### Data dictionary
 
@@ -76,19 +76,19 @@ PK = primary key; FK = foreign key; geometry types are proposed PostGIS types. E
 
 ## 6. Class Diagram
 
-![Class Diagram](diagrams/02_Class_Diagram.png)
+![Class Diagram](02_Class_Diagram.png)
 
 The domain classes represent the database entities. AccessibilityService calculates and classifies shortest paths, SpatialRepository manages storage and retrieval, and MapView displays the results. Domain associations are specified in the ERD; this class diagram additionally illustrates the software dependencies.
 
 ## 7. Use Case Diagram
 
-![Use Case Diagram](diagrams/03_Use_Case_Diagram.png)
+![Use Case Diagram](03_Use_Case_Diagram.png)
 
 The GIS specialist prepares and analyses the data. Citizens view maps; planners identify underserved buildings and inspect indicators. Administrators manage access and database maintenance. The routing use case includes shortest path calculation and result classification/storage.
 
 ## 8. Sequence Diagram
 
-![Sequence Diagram](diagrams/04_Sequence_Diagram.png)
+![Sequence Diagram](04_Sequence_Diagram.png)
 
 The GIS specialist requests an analysis. The service loads validated inputs from the spatial repository and calls the routing engine. The shortest reachable park entrance is selected, the result is classified and stored, and the map is refreshed. The same process is repeated for each selected building.
 
